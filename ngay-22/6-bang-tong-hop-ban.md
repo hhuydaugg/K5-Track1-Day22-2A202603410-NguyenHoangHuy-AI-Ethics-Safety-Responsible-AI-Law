@@ -3,7 +3,7 @@
 > Điền theo [Bài tập 2](../docs/06-table-pattern.md). Cả bàn chốt chung hai phần: **A** tổng hợp theo ngành, **B** kết luận bốn câu hỏi rút ra từ phần A. **Mỗi người** chép cả hai phần vào file này trong repo của mình.
 
 - Bàn số: <!-- Điền -->
-- Thành viên và ngành: Nguyễn Hoàng Huy — Giáo dục / AI tutor; <!-- Điền: Họ tên — ngành của từng bạn còn lại -->
+- Thành viên và ngành: Nguyễn Hoàng Huy — Giáo dục / AI tutor; Vũ Gia Linh — HR / tuyển dụng; Nguyễn Huy Tân — Y tế / symptom checker / health assistant
 
 ## A · Tổng hợp theo ngành
 
@@ -12,14 +12,14 @@ Mỗi ngành trong bàn một dòng; hai người cùng ngành thì gộp chung 
 | Ngành | Mức độ high stakes | Harm hay lặp lại | Layer hay bắt đầu lỗi | Human in the loop hoặc guardrail |
 |---|---|---|---|---|
 | Giáo dục / AI tutor (Huy) | Cao cho chấm điểm, phát hiện gian lận, xếp loại học sinh; Trung bình cho AI tutor giải bài thường ngày. Lý do: ảnh hưởng tới điểm thi, xét tuyển, kỷ luật, tiền hỗ trợ của học sinh, phần lớn là trẻ vị thành niên, thường chỉ biết khi đã có kết quả. | Opportunity loss: cả 3 case (Ofqual, Turnitin, Nevada). Dignity loss: Ofqual, Turnitin. Financial loss: Nevada. | Model: Ofqual (căn cứ một phần, từ số liệu của Ofqual), Turnitin (Turnitin tự nhận). UX: Turnitin (có căn cứ). Safety system: giả thuyết ở Ofqual và Nevada. Nevada: Model cũng là giả thuyết. | Giáo viên hoặc giám khảo duyệt mọi kết quả AI làm đổi điểm, gắn cờ gian lận hoặc đổi diện hỗ trợ trước khi công bố, có quyền gạt và ghi lý do; học sinh có kênh khiếu nại với người thật; theo dõi tỷ lệ gạt. |
-| <!-- Điền: ngành (người mang) --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| <!-- Điền: ngành (người mang) --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
+| HR / tuyển dụng (Vũ Gia Linh) | Cao: kết quả lọc hồ sơ quyết định ai được phỏng vấn, ảnh hưởng thẳng tới cơ hội việc làm; ứng viên thường không biết hồ sơ bị AI chấm | Opportunity loss, Dignity loss (iTutorGroup, Workday) | Giả thuyết, nguồn không công bố kiến trúc: logic quyết định do người lập trình (iTutorGroup) và model hoặc dữ liệu huấn luyện (Workday) | Recruiter hoặc HR xem lại mọi hồ sơ bị AI loại trước khi gửi thư từ chối, có quyền gạt kết quả; kiểm định kỳ tỷ lệ qua vòng theo nhóm tuổi và giới tính |
+| Y tế / symptom checker / health assistant (Nguyễn Huy Tân) | Cao: AI về danh nghĩa chỉ gợi ý nhưng thực tế quyết định người bệnh có đi khám, bác sĩ có được cảnh báo hay không; quyền lợi bị ảnh hưởng là sức khỏe và tính mạng, khó sửa lại; người bệnh không biết mô hình được kiểm định ra sao | Injury (Epic Sepsis Model), ở mức nguy cơ vì nghiên cứu không báo cáo hậu quả trên bệnh nhân; phụ: gánh nặng cảnh báo cho nhân viên y tế | Giả thuyết: Model (AUC 0,63; mô hình độc quyền, không công bố dữ liệu huấn luyện); giả thuyết phụ: Safety system (ngưỡng phát cảnh báo) | Bác sĩ hoặc điều dưỡng xác nhận trước khi hành động theo chẩn đoán, phân loại khẩn cấp, lời khuyên dùng thuốc; chuyển người ngay khi người dùng khai triệu chứng nguy hiểm; kiểm định mô hình trên bệnh nhân của cơ sở trước khi triển khai và định kỳ, tách theo nhóm; theo dõi tỷ lệ gạt |
 
 ## B · Bốn câu hỏi
 
 | Câu hỏi | Kết luận của bàn | Case dẫn chứng |
 |---|---|---|
-| Ngành nào high stakes hơn? | <!-- Điền --> | <!-- Điền: tên case (người — ngành) --> |
-| Harm nào hay lặp lại? | <!-- Điền --> | <!-- Điền --> |
-| Layer nào hay bắt đầu lỗi? | <!-- Điền --> | <!-- Điền --> |
-| Ngành nào cần human-in-the-loop hoặc guardrail chặt hơn? | <!-- Điền --> | <!-- Điền --> |
+| Ngành nào high stakes hơn? | Cả ba ngành đều được chấm Cao. Y tế cao nhất, vì tổn hại là sức khỏe và tính mạng, khó sửa lại. HR và Giáo dục chạm tới cơ hội (việc làm, điểm thi, xét tuyển, tiền hỗ trợ), phần nào sửa lại được: Ofqual trả điểm giáo viên đề xuất sau 4 ngày, iTutorGroup chi 365.000 USD cho ứng viên bị loại. | Epic Sepsis Model bỏ sót 67% ca nhiễm trùng huyết (Tân — Y tế); Ofqual A level 2020 (Huy — Giáo dục); iTutorGroup (Linh — HR) |
+| Harm nào hay lặp lại? | Opportunity loss lặp lại nhiều nhất: 5/6 case của bàn. Dignity loss ở 4/6 case. Ở cả 6 case, người chịu hại chính là người không dùng sản phẩm: ứng viên, học sinh, bệnh nhân. | Opportunity loss: iTutorGroup, Workday (Linh — HR); Ofqual, Turnitin, Nevada (Huy — Giáo dục). Dignity loss: iTutorGroup, Workday, Ofqual, Turnitin. Bệnh nhân không biết mình đang được chấm: Epic Sepsis Model (Tân — Y tế) |
+| Layer nào hay bắt đầu lỗi? | Model được nêu ở cả 6 case, nhưng 4 case chỉ là giả thuyết vì hệ thống độc quyền, nguồn không công bố kiến trúc. Chỉ Turnitin có căn cứ rõ (Turnitin tự nhận), Ofqual có căn cứ một phần. Lớp lặp lại thứ hai là Safety system, cũng là giả thuyết: một ngưỡng quyết định cứng chạy mà nguồn không nhắc bước người duyệt (4 case). Chỉ Turnitin có căn cứ cho lớp UX. | Model giả thuyết: Workday, iTutorGroup (Linh — HR); Epic Sepsis Model (Tân — Y tế); Nevada (Huy — Giáo dục). Safety system giả thuyết: ngưỡng cảnh báo của Epic (Tân); ngưỡng 72 của Nevada và ca lệch lớn ở Ofqual (Huy); quy tắc loại theo tuổi ở iTutorGroup (Linh). UX có căn cứ: Turnitin (Huy) |
+| Ngành nào cần human-in-the-loop hoặc guardrail chặt hơn? | Y tế cần chặt nhất: bác sĩ xác nhận trước khi hành động, chuyển người ngay khi gặp triệu chứng nguy hiểm, vì tổn hại khó sửa. HR và Giáo dục cần người duyệt trước khi kết quả bất lợi có hiệu lực (thư từ chối, công bố điểm, cờ gian lận, cắt hỗ trợ) và kiểm định kỳ theo nhóm (tuổi, giới, trường). Guardrail chung cho cả ba ngành: kiểm mô hình trên dữ liệu thật của nơi dùng trước khi triển khai rộng. | Epic Sepsis Model được dùng ở hàng trăm bệnh viện dù hiệu năng kém (Tân — Y tế); Turnitin thừa nhận kết quả thực tế khác phòng lab (Huy — Giáo dục); iTutorGroup từ chối ngay lúc nộp, trước khi có người xem hồ sơ (Linh — HR) |
