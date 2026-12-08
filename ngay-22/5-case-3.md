@@ -1,6 +1,4 @@
-# 5 · Case study 3 (nếu có) — <!-- Điền tên case -->
-
-> Không làm case 3: xóa toàn bộ nội dung file này và chỉ để lại dòng `Không làm case 3.`
+# 5 · Case study 3 (nếu có) — Điểm dự báo tốt nghiệp của Infinite Campus dùng để cấp ngân sách cho học sinh "at-risk" ở Nevada (2023–2024)
 
 > Brief Case theo [Bước 3a](../docs/04-brief-case.md), rồi Harm Map Worksheet theo [Bước 3b](../docs/05-harm-map.md). Cùng ngành với các case khác, khác sự kiện. Xem [ví dụ Amazon](../docs/02-example.md).
 
@@ -8,26 +6,26 @@
 
 | Mục | Nội dung |
 |---|---|
-| 1. Tổ chức / sản phẩm AI | <!-- Điền --> |
-| 2. Thời gian, địa điểm / bối cảnh | <!-- Điền --> |
-| 3. AI được dùng để làm gì | <!-- Điền --> |
-| 4. Vấn đề hoặc sự kiện đáng chú ý | <!-- Điền: đã xảy ra hay nguy cơ được phân tích --> |
-| 5. Số liệu có nguồn | <!-- Điền: <con số> <đo điều gì>, <phạm vi/thời gian> [số nguồn] --> |
-| 6. Nguồn | <!-- Điền: [1] Tên bài · đơn vị đăng · ngày đăng · đường dẫn --> |
-| 7. Phân biệt bằng chứng và nhận định | <!-- Điền: Đã xác nhận: … · Nhận định của tôi: … · Chưa có bằng chứng: … --> |
+| 1. Tổ chức / sản phẩm AI | Bang Nevada (Nevada Department of Education) · mô hình dự báo dùng machine learning do Infinite Campus phát triển, cho mỗi học sinh một "grad score" [1][2] |
+| 2. Thời gian, địa điểm / bối cảnh | Từ ngân sách giáo dục 2023, áp dụng cho năm học 2023–2024 · Nevada, Mỹ · xác định học sinh "at-risk" để cấp thêm tiền cho trường [1][2]. AIID ghi ngày sự cố là 11/10/2024, lúc vụ việc lên báo toàn quốc [2]. |
+| 3. AI được dùng để làm gì | Dự báo khả năng một học sinh không tốt nghiệp, từ 75 đầu vào như điểm, điểm thi chuẩn hóa, chuyên cần [1]. Điểm chạy từ 50 đến 150; ngưỡng 72 quyết định bang có cấp thêm tiền cho học sinh đó hay không [1]. Cách cũ xác định "at-risk" chủ yếu theo thu nhập gia đình (diện được ăn trưa miễn phí hoặc giảm giá) [1][2]. |
+| 4. Vấn đề hoặc sự kiện đáng chú ý | **Đã xảy ra:** số học sinh được tính là "at-risk" giảm mạnh sau khi đổi sang mô hình [1][2]. AIID mô tả việc xếp loại lại "allegedly caused significant budget cuts" ở các trường phục vụ học sinh thu nhập thấp [2]. New America ghi rằng năm đầu bang chưa giảm tổng tiền cho nhóm at-risk, nên ít học sinh hơn nhưng mỗi em được nhiều tiền hơn [1].<br>**Nguy cơ được phân tích:** mô hình có thể bị dùng làm "political cover" để cắt ngân sách giáo dục về sau [1]. |
+| 5. Số liệu có nguồn | • **288.000 → 63.000** học sinh đủ điều kiện nhận tiền bổ sung, từ năm học 2022–23 sang năm học sau [1]<br>• **Hơn 270.000** học sinh at-risk năm 2022 (cách cũ) → **dưới 65.000** trong năm học 2023–2024 (mô hình mới) [2]. Hai nguồn lệch số; tôi ghi cả hai<br>• **75** đầu vào; thu nhập thấp chỉ là **1** trong 75 [1]<br>• Thang điểm **50–150**, ngưỡng **72** [1]<br>• **75%** học sinh từng đủ điều kiện bị cắt khoản hỗ trợ này [1] |
+| 6. Nguồn | [1] "When Students Get Lost in the Algorithm: The Problems with Nevada's AI School Funding Experiment" · New America · 03/04/2024 · https://www.newamerica.org/insights/when-students-get-lost-in-the-algorithm-the-problems-with-nevadas-ai-school-funding-experiment-2/<br>[2] "Incident 808: Infinite Campus AI-Driven Student Risk Model Leads to Cuts in Support for Nevada's Low-Income Schools" · AI Incident Database · ngày sự cố 11/10/2024, truy cập 08/12/2026 · https://incidentdatabase.ai/cite/808/ |
+| 7. Phân biệt bằng chứng và nhận định | **Đã xác nhận:** bang dùng mô hình machine learning của Infinite Campus với 75 đầu vào; danh sách biến được công khai nhưng trọng số thì không [1]. Số học sinh at-risk giảm từ khoảng 270.000–288.000 xuống khoảng 63.000–65.000 [1][2].<br>**Nhận định của tôi:** Phần lớn mức giảm đến từ việc đổi định nghĩa "at-risk" (từ "nghèo" sang "khó tốt nghiệp") và từ việc chọn ngưỡng 72, chứ không chỉ do mô hình dự báo sai. New America cũng viết nhu cầu của học sinh "didn't change overnight—only the methods used to identify them" [1]. Vì vậy sửa mô hình mà giữ ngưỡng cứng thì vẫn có thể loại phần lớn học sinh nghèo.<br>**Chưa có bằng chứng:** (a) Trường cụ thể nào bị cắt bao nhiêu tiền: AIID viết dạng "allegedly" và "reportedly" [2]; bài gốc AIID dẫn là của New York Times, có paywall, tôi chưa đọc. (b) Mô hình dự báo tốt nghiệp đúng tới đâu: nguồn không công bố số đo độ chính xác, và trọng số không công khai [1]. (c) Lý do hai nguồn lệch số (288.000 và 270.000): tôi chưa có số chính thức của bang. (d) Ảnh hưởng tới kết quả học tập của học sinh bị loại: chưa có ai đo. |
 
 ## Harm Map Worksheet
 
 | Trường | Phân tích của tôi |
 |---|---|
-| 1. High risk moment | <!-- Điền --> |
-| 2. Stakeholder bị ảnh hưởng | <!-- Điền --> |
-| 3. Failure mode | <!-- Điền: kiểu lỗi trong 8 kiểu + căn cứ --> |
-| 4. Layer bắt đầu lỗi | <!-- Điền: lớp + căn cứ, hoặc "Chưa đủ dữ liệu. Giả thuyết: …" --> |
-| 5. Harm xảy ra là gì? | <!-- Điền: tổn hại với từng bên; đã xảy ra hay nguy cơ --> |
-| 6. Harm lens | <!-- Điền --> |
-| 7. Severity | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 8. Scale | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 9. Probability | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 10. Frequency | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 11. Vì sao? | <!-- Điền: lý do cho các mức ở trường 7–10, dẫn về nguồn --> |
+| 1. High risk moment | Bang chạy mô hình cho từng học sinh rồi so grad score với ngưỡng 72, để quyết định trường có được cấp thêm tiền cho em đó trong năm học hay không [1]. |
+| 2. Stakeholder bị ảnh hưởng | Học sinh thu nhập thấp bị đưa ra khỏi diện at-risk (không dùng hệ thống); trường và khu học chánh phục vụ nhiều học sinh nghèo (AIID liệt kê Nevada school districts, Somerset Academy, Mater Academy of Nevada [2]); phụ huynh và công chúng (không kiểm tra được cách tính); Bộ Giáo dục bang Nevada; Infinite Campus. |
+| 3. Failure mode | **Thiên lệch (bias / fairness)**, căn cứ: [1] viết grad score "systematically deemphasize economic status", thu nhập chỉ là 1 trong 75 đầu vào. AIID xếp rủi ro chính là "Unfair discrimination and misrepresentation" [2] (nhãn này do máy gán, chưa được người kiểm lại).<br>**Tin AI quá mức (over reliance)**, căn cứ: bang dùng thẳng output với một ngưỡng cố định để cấp tiền [1], trong khi trọng số không công khai nên "there is no way to meaningfully evaluate whether the model really identifies the students with the highest levels of need" [1]. Người tin quá mức ở đây là cơ quan ra chính sách. |
+| 4. Layer bắt đầu lỗi | Chưa đủ dữ liệu. Giả thuyết: **Model**, vì nguồn [1] mô tả mô hình có 75 đầu vào, thu nhập chỉ là một, trọng số không công bố; và **Safety system**, vì [1] mô tả một ngưỡng cứng 72 quyết định cấp tiền mà nguồn không nhắc bước duyệt hay khiếu nại nào cho học sinh bị loại. |
+| 5. Harm xảy ra là gì? | **Học sinh thu nhập thấp bị loại**: mất khoản hỗ trợ bổ sung. [1] viết "hundreds of thousands of low-income students across the state are no longer receiving supplemental aid" (**đã xảy ra**). Kết quả học tập kém đi vì thiếu hỗ trợ: **nguy cơ**, chưa có số đo.<br>**Trường phục vụ nhiều học sinh nghèo**: bị cắt ngân sách. AIID ghi là đã xảy ra nhưng dùng chữ "allegedly" [2]. [1] nói tổng tiền năm đầu không giảm, nên thiệt hại nằm ở chỗ tiền dồn về ít học sinh hơn (**được báo cáo đã xảy ra**, chưa có số theo từng trường).<br>**Phụ huynh và công chúng**: không kiểm được vì sao con mình bị loại, do trọng số không công khai [1] (**đã xảy ra**).<br>**Bộ Giáo dục bang Nevada**: vụ việc bị báo chí toàn quốc chú ý từ tháng 10/2024 [2] (**đã xảy ra**). Ngân sách bị cắt về sau với mô hình làm lý do: **nguy cơ** [1]. |
+| 6. Harm lens | Financial loss (trường và học sinh mất tiền hỗ trợ) · Opportunity loss (học sinh mất hỗ trợ học tập) |
+| 7. Severity | **Cao.** AIID mô tả việc này "reportedly left thousands of vulnerable children without resources and support" [2], và [1] nói hàng trăm nghìn học sinh thu nhập thấp không còn nhận hỗ trợ bổ sung. Không lên mức Nghiêm trọng vì nguồn chưa cho thấy hậu quả tới học tập hay an toàn của học sinh. |
+| 8. Scale | Khoảng 225.000 học sinh ra khỏi diện được cấp thêm tiền (288.000 − 63.000, tôi tự trừ từ số của [1]); theo số của [2] là hơn 205.000. Phạm vi: học sinh công lập toàn bang Nevada [1]. |
+| 9. Probability | 75% cho một học sinh từng đủ điều kiện bị cắt khoản hỗ trợ khi bang đổi sang grad score [1]. |
+| 10. Frequency | Chưa đủ dữ liệu để đánh giá |
+| 11. Vì sao? | Severity dẫn câu của AIID [2] và New America [1]. Scale tính từ số học sinh của hai nguồn. Probability lấy từ tỷ lệ 75% ở [1]. Frequency không chấm được: nguồn chỉ có số của năm đầu áp dụng, chưa có số các năm sau để biết bao nhiêu học sinh bị loại mỗi năm. |

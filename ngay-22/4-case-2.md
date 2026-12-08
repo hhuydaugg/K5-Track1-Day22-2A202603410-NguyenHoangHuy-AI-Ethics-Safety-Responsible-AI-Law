@@ -1,4 +1,4 @@
-# 4 · Case study 2 — <!-- Điền tên case -->
+# 4 · Case study 2 — Máy dò bài viết bằng AI của Turnitin, và vì sao Vanderbilt tắt nó (Mỹ, 2023)
 
 > Brief Case theo [Bước 3a](../docs/04-brief-case.md), rồi Harm Map Worksheet theo [Bước 3b](../docs/05-harm-map.md). Cùng ngành với các case khác, khác sự kiện. Xem [ví dụ Amazon](../docs/02-example.md).
 
@@ -6,26 +6,26 @@
 
 | Mục | Nội dung |
 |---|---|
-| 1. Tổ chức / sản phẩm AI | <!-- Điền --> |
-| 2. Thời gian, địa điểm / bối cảnh | <!-- Điền --> |
-| 3. AI được dùng để làm gì | <!-- Điền --> |
-| 4. Vấn đề hoặc sự kiện đáng chú ý | <!-- Điền: đã xảy ra hay nguy cơ được phân tích --> |
-| 5. Số liệu có nguồn | <!-- Điền: <con số> <đo điều gì>, <phạm vi/thời gian> [số nguồn] --> |
-| 6. Nguồn | <!-- Điền: [1] Tên bài · đơn vị đăng · ngày đăng · đường dẫn --> |
-| 7. Phân biệt bằng chứng và nhận định | <!-- Điền: Đã xác nhận: … · Nhận định của tôi: … · Chưa có bằng chứng: … --> |
+| 1. Tổ chức / sản phẩm AI | Turnitin · tính năng AI writing detection (phát hiện bài viết do AI) nằm trong Similarity Report [1][2]. Bên dùng trong case: Vanderbilt University [1]. |
+| 2. Thời gian, địa điểm / bối cảnh | Turnitin bật tính năng vào tháng 4/2023 [1]. Ngày 16/08/2023, Vanderbilt (Mỹ) thông báo tắt nó [1]. Bối cảnh: giảng viên kiểm bài nộp của sinh viên sau khi các công cụ viết bằng AI phổ biến. |
+| 3. AI được dùng để làm gì | Ước tính bao nhiêu phần trăm một bài nộp do AI viết, và tô sáng những câu bị nghi [1][2]. Giảng viên dùng con số này khi xem xét gian lận học thuật [2]. |
+| 4. Vấn đề hoặc sự kiện đáng chú ý | **Đã xảy ra:** Turnitin bật tính năng khi báo trước chưa tới 24 giờ, lúc đầu không cho tắt, và không giải thích cách hoạt động [1]. Turnitin thừa nhận kết quả khi dùng thực tế khác với kết quả trong phòng lab, và bài có dưới 20% bị phát hiện là AI thì hay báo nhầm hơn [2]. Vanderbilt tắt tính năng "for the foreseeable future" [1].<br>**Nguy cơ được phân tích:** Vanderbilt ước tính nếu dùng với lượng bài năm 2022 thì khoảng 750 bài có thể bị gắn nhãn sai [1]. Máy dò AI nói chung dễ gắn nhãn AI cho bài của người không nói tiếng Anh bản ngữ [1][3]. |
+| 5. Số liệu có nguồn | • **1%**: tỷ lệ báo nhầm (false positive) Turnitin công bố lúc ra mắt [1]. Sau đó Turnitin ghi rõ: dưới 1% ở cấp bài, với bài bị phát hiện trên 20% AI, tức khoảng 1 trên 100 bài do người viết [2]<br>• **~4%**: tỷ lệ báo nhầm ở cấp câu, tức trong 100 câu bị tô sáng có khoảng 4 câu do người viết [2]<br>• **75.000** bài Vanderbilt nộp vào Turnitin năm 2022 → khoảng **750** bài có thể bị gắn nhãn sai (ước tính của Vanderbilt, không phải số đo) [1]<br>• **38,5 triệu** bài đã chạy qua máy dò tính đến 14/05/2023; **9,6%** bị báo trên 20% AI, **3,5%** bị báo 80–100% AI [2]<br>• **800.000** bài viết từ trước khi có ChatGPT được Turnitin chạy lại để kiểm báo nhầm; ngưỡng tối thiểu nâng từ **150** lên **300** từ [2]<br>• **61,22%** bài TOEFL của người học tiếng Anh như ngoại ngữ bị bảy máy dò AI phân loại là AI viết; **18/91** bài (19%) bị cả bảy máy cùng gắn nhãn; **89/91** (97%) bị ít nhất một máy gắn cờ [3] |
+| 6. Nguồn | [1] "Guidance on AI Detection and Why We're Disabling Turnitin's AI Detector" · Vanderbilt University, Brightspace · 16/08/2023 · https://www.vanderbilt.edu/brightspace/2023/08/16/guidance-on-ai-detection-and-why-were-disabling-turnitins-ai-detector/<br>[2] "AI writing detection update from Turnitin's Chief Product Officer" · Turnitin (blog) · 23/05/2023 · https://www.turnitin.com/blog/ai-writing-detection-update-from-turnitins-chief-product-officer<br>[3] "AI-Detectors Biased Against Non-Native English Writers" · Stanford HAI · 15/05/2023 · https://hai.stanford.edu/news/ai-detectors-biased-against-non-native-english-writers |
+| 7. Phân biệt bằng chứng và nhận định | **Đã xác nhận:** Turnitin tự công bố tỷ lệ báo nhầm dưới 1% ở cấp bài và ~4% ở cấp câu, và tự thừa nhận không loại bỏ được báo nhầm [2]. Vanderbilt đã tắt tính năng [1].<br>**Nhận định của tôi:** Rủi ro chính không nằm ở con số 1%, mà ở chỗ một con số phần trăm trong báo cáo "chính thức" dễ được đọc như bằng chứng. Turnitin từng cân nhắc ẩn điểm dưới 20% vì kém tin cậy, nhưng giáo viên không muốn bị ẩn điểm, nên cuối cùng chỉ thêm dấu * [2]: điểm kém tin cậy vẫn hiện trước mắt người ra quyết định. Tôi không nhân 38,5 triệu bài với 1%, vì nguồn không cho biết bao nhiêu bài trong đó do người viết.<br>**Chưa có bằng chứng:** (a) Số sinh viên bị buộc tội oan vì Turnitin: Vanderbilt dẫn các bài báo về những vụ như vậy [1], nhưng tôi chưa mở các bài đó và không có con số. (b) Turnitin có lệch với người viết không bản ngữ hay không: nghiên cứu ở [3] thử bảy máy dò và nguồn không nói Turnitin có trong số đó. (c) Cách mô hình của Turnitin hoạt động: Turnitin không công bố, chỉ nói là tìm "patterns common in AI writing" [1]. |
 
 ## Harm Map Worksheet
 
 | Trường | Phân tích của tôi |
 |---|---|
-| 1. High risk moment | <!-- Điền --> |
-| 2. Stakeholder bị ảnh hưởng | <!-- Điền --> |
-| 3. Failure mode | <!-- Điền: kiểu lỗi trong 8 kiểu + căn cứ --> |
-| 4. Layer bắt đầu lỗi | <!-- Điền: lớp + căn cứ, hoặc "Chưa đủ dữ liệu. Giả thuyết: …" --> |
-| 5. Harm xảy ra là gì? | <!-- Điền: tổn hại với từng bên; đã xảy ra hay nguy cơ --> |
-| 6. Harm lens | <!-- Điền --> |
-| 7. Severity | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 8. Scale | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 9. Probability | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 10. Frequency | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 11. Vì sao? | <!-- Điền: lý do cho các mức ở trường 7–10, dẫn về nguồn --> |
+| 1. High risk moment | Giảng viên mở Similarity Report, thấy phần trăm "AI writing" và các câu bị tô sáng trên bài của một sinh viên, rồi quyết định có mở thủ tục gian lận học thuật hay không [1][2]. |
+| 2. Stakeholder bị ảnh hưởng | Sinh viên có bài bị chấm (không dùng công cụ); sinh viên viết tiếng Anh như ngoại ngữ; giảng viên (người dùng công cụ); trường đại học (Vanderbilt và các trường khác); Turnitin. |
+| 3. Failure mode | **Tin AI quá mức (over reliance)**, căn cứ: Turnitin dặn giáo viên dùng điểm để mở đầu cuộc nói chuyện với sinh viên, vì báo nhầm không loại bỏ được [2]; Vanderbilt nhắc các vụ sinh viên bị buộc tội dùng AI oan đã được báo chí đưa tin, có vụ liên quan tới Turnitin [1].<br>**Thiên lệch (bias / fairness)**, căn cứ: [3] thấy máy dò AI phân loại 61,22% bài TOEFL là do AI viết, trong khi gần như không sai với bài của học sinh lớp 8 sinh ra ở Mỹ; Vanderbilt dẫn lại kết quả này khi quyết định tắt [1]. Căn cứ này áp cho máy dò AI nói chung, chưa chứng minh riêng cho Turnitin (xem mục 7). |
+| 4. Layer bắt đầu lỗi | **Model**, có căn cứ: Turnitin viết "We cannot mitigate the risk of false positives completely given the nature of AI writing and analysis", và thừa nhận kết quả thực tế khác phòng lab [2].<br>**Giao diện (UX)**, có căn cứ: Turnitin phải sửa giao diện, thêm dấu * cho điểm dưới 20% vì kém tin cậy [2]; tính năng bật cho khách hàng khi báo trước chưa tới 24 giờ, không tắt được, không có giải thích [1]. Người dùng nhận một con số mà không biết nó được tính thế nào. |
+| 5. Harm xảy ra là gì? | **Sinh viên có bài bị chấm**: bị gắn nhãn AI sai, dẫn tới bị nghi gian lận, bị điểm thấp hoặc bị kỷ luật. Ở Vanderbilt đây là **nguy cơ** (khoảng 750 bài mỗi năm, theo ước tính [1]). Ở các trường khác, [1] nói đã có những vụ buộc tội oan (**đã xảy ra** theo [1], tôi chưa kiểm bài gốc).<br>**Sinh viên viết tiếng Anh như ngoại ngữ**: dễ bị gắn cờ hơn (**nguy cơ**, suy từ [3], chưa chứng minh riêng cho Turnitin).<br>**Giảng viên**: mất thời gian xác minh, quan hệ với sinh viên xấu đi khi buộc tội sai (**nguy cơ**).<br>**Trường đại học**: Vanderbilt phải tắt tính năng và ra hướng dẫn mới (**đã xảy ra** [1]); bài của sinh viên bị gửi cho một công ty khác với chính sách dữ liệu không rõ, đây là lo ngại riêng tư mà Vanderbilt nêu (**nguy cơ** [1]).<br>**Turnitin**: phải sửa sản phẩm, nâng ngưỡng 300 từ và thêm dấu * (**đã xảy ra** [2]). |
+| 6. Harm lens | Dignity loss (bị nghi gian lận) · Opportunity loss (điểm, kỷ luật học thuật) · Privacy loss (bài nộp gửi cho bên thứ ba) |
+| 7. Severity | **Cao.** Hậu quả của báo nhầm là sinh viên bị buộc tội gian lận: [1] viết "false accusations of AI usage being leveled against students", và Turnitin tự viết rằng "behind each false positive instance is a real student" [2]. Không lên mức Nghiêm trọng vì nguồn không mô tả hậu quả như đuổi học. |
+| 8. Scale | 38,5 triệu bài đã chạy qua máy dò tính đến 14/05/2023 [2]. Riêng Vanderbilt khoảng 75.000 bài mỗi năm [1]. Đây là phạm vi tiếp xúc. Số bài thực sự bị báo nhầm thì nguồn không có. |
+| 9. Probability | Dưới 1% cho mỗi bài do người viết bị phát hiện trên 20% AI; ~4% cho mỗi câu bị tô sáng [2]. Bài có dưới 20% bị phát hiện thì cao hơn, nhưng Turnitin không cho số [2]. |
+| 10. Frequency | Khoảng 750 bài mỗi năm ở riêng Vanderbilt, nếu áp tỷ lệ 1% lên lượng bài năm 2022 [1]. Đây là ước tính của Vanderbilt, không phải số vụ đã đếm. |
+| 11. Vì sao? | Probability lấy từ số Turnitin tự công bố [2]. Frequency và Scale lấy từ số bài của Vanderbilt và của Turnitin [1][2]. Severity dẫn câu trong [1] và [2]. Thiếu dữ liệu: số vụ báo nhầm đã thực sự dẫn tới kỷ luật, và tỷ lệ báo nhầm của riêng Turnitin theo nhóm người viết (bản ngữ hay không). |

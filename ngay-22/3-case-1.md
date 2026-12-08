@@ -1,4 +1,4 @@
-# 3 · Case study 1 — <!-- Điền tên case -->
+# 3 · Case study 1 — Thuật toán chuẩn hóa điểm A level của Ofqual (Anh, 2020)
 
 > Brief Case theo [Bước 3a](../docs/04-brief-case.md), rồi Harm Map Worksheet theo [Bước 3b](../docs/05-harm-map.md). Cùng ngành với các case khác, khác sự kiện. Xem [ví dụ Amazon](../docs/02-example.md).
 
@@ -6,26 +6,26 @@
 
 | Mục | Nội dung |
 |---|---|
-| 1. Tổ chức / sản phẩm AI | <!-- Điền --> |
-| 2. Thời gian, địa điểm / bối cảnh | <!-- Điền --> |
-| 3. AI được dùng để làm gì | <!-- Điền --> |
-| 4. Vấn đề hoặc sự kiện đáng chú ý | <!-- Điền: đã xảy ra hay nguy cơ được phân tích --> |
-| 5. Số liệu có nguồn | <!-- Điền: <con số> <đo điều gì>, <phạm vi/thời gian> [số nguồn] --> |
-| 6. Nguồn | <!-- Điền: [1] Tên bài · đơn vị đăng · ngày đăng · đường dẫn --> |
-| 7. Phân biệt bằng chứng và nhận định | <!-- Điền: Đã xác nhận: … · Nhận định của tôi: … · Chưa có bằng chứng: … --> |
+| 1. Tổ chức / sản phẩm AI | Ofqual, cơ quan quản lý thi cử của Anh · quy trình "statistical standardisation" (chuẩn hóa thống kê) dùng để tính điểm AS, A level và GCSE năm 2020 [1] |
+| 2. Thời gian, địa điểm / bối cảnh | Mùa hè 2020 · Anh · kỳ thi bị hủy sau khi trường học đóng cửa từ tháng 3 (COVID-19) [1]. Ofqual công bố kết quả A level ngày 13/08/2020 [1]. Ngày 17/08/2020, Ofqual đổi sang cấp điểm theo đề xuất của giáo viên [3]. |
+| 3. AI được dùng để làm gì | Trường nộp cho mỗi môn hai thứ: điểm giáo viên dự đoán học sinh sẽ đạt (CAG) và thứ hạng của học sinh [1]. Mô hình dự báo phân bố điểm của từng trường từ quan hệ giữa thành tích trước đó của học sinh và kết quả ở năm tham chiếu [1], rồi tính ra "calculated grade" thay cho CAG. Trường có dưới 5 thí sinh một môn được giữ nguyên CAG [2]. |
+| 4. Vấn đề hoặc sự kiện đáng chú ý | **Đã xảy ra.** Điểm do thuật toán tính thấp hơn điểm giáo viên đề xuất ở 39% lượt thi A level [2]. Sau phản ứng của dư luận, Ofqual bỏ điểm tính và cấp điểm theo đề xuất của giáo viên; Chủ tịch Ofqual viết rằng quy trình "caused real anguish and damaged public confidence" và xin lỗi [3]. AI Incident Database xếp sự việc là sự cố AI số 374 [4]. |
+| 5. Số liệu có nguồn | • **39%** lượt thi A level có điểm tính thấp hơn CAG; 59% bằng CAG; hơn 2% cao hơn. Đo trên điểm A level, Anh, 2020 [2]<br>• **10,3%** thí sinh nhận điểm tính có tổng thấp hơn CAG từ 3 bậc trở lên [2]<br>• Chênh lệch **giữa các trường** giải thích **hơn 30%** khả năng một thí sinh bị hạ từ 3 bậc. Đặc điểm của thí sinh giải thích **dưới 1%** [2]<br>• **68%** thí sinh có ít nhất một môn được nâng khi Ofqual cấp điểm cuối cùng [2]<br>• CAG ở mức A trở lên cao hơn kết quả năm 2019 **12,5%** [1]<br>• Tỷ lệ đạt A trở lên khi công bố ngày 13/08: **27,6%** năm 2020, so với **25,2%** năm 2019 [1]<br>• **96,4%** điểm A level bằng CAG hoặc lệch trong phạm vi một bậc (AS: 91,5%) [1] |
+| 6. Nguồn | [1] "Guide to AS and A level results for England, 2020" · Ofqual (GOV.UK) · 13/08/2020 · https://www.gov.uk/government/news/guide-to-as-and-a-level-results-for-england-2020<br>[2] "Grading gaps in summer 2020: who was affected by differences between centre assessment grades and calculated grades?" · Ofqual (GOV.UK), research and analysis · cập nhật 02/08/2021 · https://www.gov.uk/government/publications/evaluation-of-centre-assessment-grades-and-grading-gaps-in-summer-2020/grading-gaps-in-summer-2020-who-was-affected-by-differences-between-centre-assessment-grades-and-calculated-grades<br>[3] "Statement from Roger Taylor, Chair, Ofqual" · Ofqual (GOV.UK) · 17/08/2020 · https://www.gov.uk/government/news/statement-from-roger-taylor-chair-ofqual<br>[4] "Incident 374: UK Ofqual's Algorithm Disproportionately Provided Lower Grades Than Teachers' Assessments" · AI Incident Database · ngày sự cố 13/08/2020, truy cập 08/12/2026 · https://incidentdatabase.ai/cite/374/ |
+| 7. Phân biệt bằng chứng và nhận định | **Đã xác nhận:** Ofqual tự công bố rằng 39% lượt thi A level bị hạ so với CAG, rằng chênh lệch giữa các trường giải thích hơn 30% khả năng bị hạ từ 3 bậc [2], và rằng sau 4 ngày đã bỏ điểm tính [3].<br>**Nhận định của tôi:** Mô hình neo kết quả cá nhân vào phân bố điểm của trường. Vì vậy một học sinh giỏi ở trường có lịch sử điểm thấp có thể bị kéo xuống vì thành tích của các khóa trước, tức là vì điều em không kiểm soát được. Trường nhỏ lại được giữ CAG, nên cùng một bài toán mà hai nhóm trường được xử lý theo hai luật khác nhau. Đây là suy luận từ số liệu ở [1] và [2], nguồn không viết đúng câu này.<br>**Chưa có bằng chứng:** (a) AIID [4] mô tả điểm bị hạ "disproportionately for state schools", nhưng tôi không tìm thấy câu này trong nguồn của Ofqual. Ngược lại, [1] viết phân tích bình đẳng "shows no evidence ... systemic bias", và [2] thấy đặc điểm thí sinh giải thích dưới 1%. (b) Số thí sinh mất suất đại học vì điểm tính: nguồn tôi đọc không có. (c) Nguồn mô tả đây là chuẩn hóa thống kê, không nói hệ thống dùng machine learning. Tôi tính đây là case AI vì đây là thuật toán quyết định điểm thi và AIID đã xếp là sự cố AI [4]. |
 
 ## Harm Map Worksheet
 
 | Trường | Phân tích của tôi |
 |---|---|
-| 1. High risk moment | <!-- Điền --> |
-| 2. Stakeholder bị ảnh hưởng | <!-- Điền --> |
-| 3. Failure mode | <!-- Điền: kiểu lỗi trong 8 kiểu + căn cứ --> |
-| 4. Layer bắt đầu lỗi | <!-- Điền: lớp + căn cứ, hoặc "Chưa đủ dữ liệu. Giả thuyết: …" --> |
-| 5. Harm xảy ra là gì? | <!-- Điền: tổn hại với từng bên; đã xảy ra hay nguy cơ --> |
-| 6. Harm lens | <!-- Điền --> |
-| 7. Severity | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 8. Scale | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 9. Probability | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 10. Frequency | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 11. Vì sao? | <!-- Điền: lý do cho các mức ở trường 7–10, dẫn về nguồn --> |
+| 1. High risk moment | Ngày 13/08/2020, điểm do thuật toán tính thay cho điểm giáo viên đề xuất được công bố cho học sinh làm kết quả A level chính thức [1], cũng là kết quả dùng để xét tuyển đại học (Ofqual có gửi thư riêng cho cán bộ tuyển sinh đại học [1]). |
+| 2. Stakeholder bị ảnh hưởng | Thí sinh A level 2020 (người bị chấm, không dùng hệ thống); thí sinh ở trường có lịch sử điểm thấp; giáo viên và trường (người nộp CAG); trường đại học (xét tuyển dựa trên điểm này); Ofqual và chính phủ Anh. |
+| 3. Failure mode | **Thiên lệch (bias / fairness)**, căn cứ ở [2]: kết quả lệch theo **trường**. Chênh lệch giữa các trường giải thích hơn 30% khả năng bị hạ từ 3 bậc, đặc điểm cá nhân dưới 1%. Trường dưới 5 thí sinh được giữ CAG nên không bị hạ.<br>**Tin AI quá mức (over reliance)**, căn cứ ở [1] và [3]: điểm tính được dùng làm kết quả chính thức dù thấp hơn CAG ở 39% lượt thi [2], đến khi dư luận phản ứng mới bị bỏ [3]. Ở đây "người dùng tin quá mức" là chính cơ quan quản lý. |
+| 4. Layer bắt đầu lỗi | **Model** (có căn cứ một phần): [1] mô tả mô hình dự báo kết quả của từng trường từ thành tích trước đó và năm tham chiếu, và tự thừa nhận "where the number of students is much smaller, the statistical model is less reliable". Số liệu "hơn 30% do trường" ở [2] khớp với thiết kế neo theo trường. Tôi chưa đọc báo cáo kỹ thuật của thuật toán.<br>**Safety system**: Chưa đủ dữ liệu. Giả thuyết: thiếu bước chặn hoặc duyệt các ca lệch lớn trước khi công bố, vì nguồn [2] ghi 10,3% thí sinh bị hạ tổng từ 3 bậc mà nguồn không nhắc bước kiểm từng ca nào trước ngày 13/08. |
+| 5. Harm xảy ra là gì? | **Thí sinh**: bị hạ điểm ở 39% lượt thi; 10,3% thí sinh bị hạ tổng từ 3 bậc [2] (**đã xảy ra**, kéo dài từ 13/08 đến khi Ofqual đổi điểm ngày 17/08 [3]). Lỡ suất đại học trong mấy ngày đó: **nguy cơ**, nguồn tôi đọc không có số.<br>**Thí sinh ở trường có lịch sử điểm thấp**: bị kéo xuống theo trường [2] (**đã xảy ra**, theo số liệu tổng hợp; nguồn không nêu ca cụ thể).<br>**Giáo viên và trường**: điểm đề xuất bị gạt ở 39% lượt thi (**đã xảy ra**).<br>**Trường đại học**: phải xét tuyển trên bộ điểm bị thay sau 4 ngày (**nguy cơ** xáo trộn tuyển sinh, nguồn tôi đọc không mô tả).<br>**Ofqual và chính phủ**: "damaged public confidence" [3] (**đã xảy ra**). |
+| 6. Harm lens | Opportunity loss (điểm thi, suất đại học) · Dignity loss (bị chấm theo lịch sử của trường thay vì năng lực của chính mình) |
+| 7. Severity | **Cao.** 10,3% thí sinh bị hạ tổng từ 3 bậc [2], trên kỳ thi dùng để xét tuyển đại học [1]. Chủ tịch Ofqual viết quy trình "caused real anguish" [3]. Không lên mức Nghiêm trọng vì điểm được trả lại sau 4 ngày [3] và không có tổn hại thể chất. |
+| 8. Scale | Áp dụng cho thí sinh AS và A level ở Anh khi công bố ngày 13/08/2020, trừ môn có dưới 5 thí sinh ở một trường [1][2]. 39% lượt thi A level bị hạ [2]. Nguồn tôi đọc không cho tổng số thí sinh, nên không quy ra số người. |
+| 9. Probability | 39% cho mỗi lượt thi A level bị hạ so với CAG [2]. Khả năng bị hạ từ 3 bậc phụ thuộc chủ yếu vào trường (hơn 30%) chứ không vào đặc điểm của thí sinh (dưới 1%) [2]. |
+| 10. Frequency | Chưa đủ dữ liệu để đánh giá |
+| 11. Vì sao? | Severity, Scale và Probability dẫn từ số Ofqual tự công bố [2], kèm câu của Chủ tịch Ofqual [3]. Frequency không chấm được: thuật toán chỉ dùng một lần, cho mùa thi 2020, và bị bỏ sau 4 ngày [3]. Không có chuỗi sự kiện để tính tần suất. Một lần nghiêm trọng không có nghĩa là hay xảy ra. |
